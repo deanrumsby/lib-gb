@@ -1,0 +1,21 @@
+{
+    "name": "@deanrumsby/lib-gb",
+    "version": "0.1.0",
+    "description": "Game Boy emulator core in Zig + WebAssembly",
+    "main": "dist/index.js",
+    "files": [
+        "dist/"
+    ],
+    "scripts": {
+        "build": "zig build npm -Drelease-small",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "gameboy",
+        "emulator",
+        "zig",
+        "wasm"
+    ],
+    "author": "Dean Rumsby",
+    "license": "MIT"
+}
